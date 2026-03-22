@@ -12,7 +12,7 @@ def epub_func(epub_filepath: str):
         print(f'{filename} not found. Invalid argument')
         return
 
-    if not (epub_filepath.endswith('.epub')):
+    if not epub_filepath.endswith('.epub'):
         filename = epub_filepath.split('/')[-1]
         print(f'{filename} is not .epub. Invalid argument')
         return
